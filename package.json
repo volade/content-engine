@@ -3,7 +3,7 @@
     "dev": "tailwindcss -i src/static/tw/tailwind-input.css -o src/static/css/cfehome-ui.css --watch"
   },
   "devDependencies": {
-    "tailwindcss": "^3.2.4"
+    "tailwindcss": "^4.3.5"
   },
   "dependencies": {
     "flowbite": "^2.2.1"
